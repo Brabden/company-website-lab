@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Past Work</title>
+</head>
+
+<body>
+    <%- include('./partials/nav') %>
+
+        <h1>Project History</h1>
+        <% pastwork.forEach((item)=> { %>
+            <li>
+                <h3>
+                    <%=item.title%>
+                </h3>
+                <p>
+                    Client : <%=item.client%>
+                </p>
+                <p>
+                    Summary : <%=item.summary%>
+                </p>
+                <% })%>
+</body>
+
+</html>

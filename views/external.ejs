@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>External Links</title>
+</head>
+
+<body>
+    <%- include('./partials/nav') %>
+        <h1>
+            Our partners and sponsors
+        </h1>
+        <% links.forEach((item, )=> { %>
+            <h3>
+                <%= item.title %>
+            </h3>
+            <p><a href="<%= item.address %>" target="_blank">
+                    <%= item.address %>
+                </a></p>
+            <% })%>
+</body>
+
+</html>
